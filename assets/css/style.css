@@ -1,0 +1,40 @@
+
+/* Tampilan dasar aplikasi */
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Tampilan navigasi */
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* Tampilan kartu */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Tampilan judul halaman */
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+/* Tampilan tabel */
+.table {
+    vertical-align: middle;
+}
+
+/* Tampilan tombol */
+.btn {
+    border-radius: 6px;
+}
+
+/* Tampilan footer */
+footer {
+    font-size: 14px;
+}
